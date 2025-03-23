@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Game</title>
+    <link href="style.css" rel="stylesheet"/>
+<!--шрифт с гугл шрифтов-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&display=swap" rel="stylesheet">
+
+
+
+
+
+
+</head>
+<body>
+    <!-- Settings Page -->
+    <div id="settings" class="page active-page">
+        <h1>Quiz Settings</h1>
+        <form id="settings-form">
+            <label>
+                Category:
+                <select id="category">
+                    <!--
+                    <option value="category_id">Category Name</option>
+                    -->
+                </select>
+            </label>
+            <br><br>
+            <label>
+                Number of Questions:
+                <input type="number" id="question-count" min="1" max="50" value="10" required>
+            </label>
+            <br><br>
+            <button type="submit">Start Quiz</button>
+        </form>
+    </div>
+
+    <!-- Quiz Page -->
+    <div id="quiz" class="page">
+        <div class="quiz-container">
+            <h2 id="question-text"></h2>
+            <div id="answers">
+                <!-- Answers will be dynamically added here -->
+            </div>
+            <button class="next-btn" id="next-btn" disabled>Next Question</button>
+        </div>
+    </div>
+
+    <!-- Results Page (Optional) -->
+    <div id="results" class="page">
+        <h2>Quiz Results</h2>
+        <p>Your Score: <span id="score"></span></p>
+        <button onclick="resetGame()">Restart Quiz</button>
+    </div>
+
+    <script src="script.js">
+    </script>
+</body>
+</html>

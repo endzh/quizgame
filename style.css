@@ -1,0 +1,68 @@
+/* Basic styling */
+body {
+    font-family: "DynaPuff", system-ui;
+    font-size: 32px;
+    color: #116466;
+    max-width: 1900px;
+    margin: 0 auto;
+    padding: 20px;
+    height: 100vh;
+    background-image: linear-gradient(#D1E8E2, #FFCB9A);
+    cursor: url('cursor.cur'), auto;
+}
+
+.page {
+    display: none;
+}
+
+.active-page {
+    display: block;
+}
+
+.quiz-container {
+    margin-top: 30px;
+}
+
+.answer-btn {
+    padding: 10px 20px;
+    margin: 5px 0;
+    width: 100%;
+}
+
+.next-btn {
+    margin-top: 20px;
+    padding: 10px 20px;
+}
+
+select {
+    background: transparent;
+    width: 260px;
+    padding: 5px;
+    font-size: 16px;
+    line-height: 1;
+    border-radius: 0;
+    height: 32px;
+    color: #116466;
+}
+input {
+    background: transparent;
+    border: 1px solid #116466;
+    color: #116466;
+    height: 22px;
+    margin-left: 10px;
+}
+
+/*label {*/
+/*    display: flex;*/
+/*    align-items: center;*/
+/*}*/
+
+button {
+    background: transparent;
+    border: 1px solid #116466;
+    color: #116466;
+    font-size: 30px;
+}
+* {
+    cursor: url('cursor.cur'), auto;
+}
